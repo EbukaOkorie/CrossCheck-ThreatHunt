@@ -144,7 +144,7 @@ Less than 20 seconds after creating the archive, data was sent out. I captured t
 | 3 | Malicious script execution | `"powershell.exe" -ExecutionPolicy Bypass -File C:\Users\5y51-D3p7\Downloads\PayrollSupportTool.ps1` |
 | 4 | Reconnaissance command | `"whoami.exe" /all` |
 | 5 | Sensitive file accessed before staging | `BonusMatrix_Draft_v3.xlsx` |
-| 6 | Initiating unique process ID | `102533274790396713` |
+| 6 | Initiating unique process ID | `2533274790396713` |
 | 7 | First outbound connection timestamp | `2025-12-03T06:27:31.1857946Z` |
 | 8 | Registry persistence key | `HKEY_CURRENT_USER\S-1-5-21-805396643-3920266184-3816603331-500\SOFTWARE\Microsoft\Windows\CurrentVersion\Run` |
 | 9 | Scheduled task name | `BonusReviewAssist` |
